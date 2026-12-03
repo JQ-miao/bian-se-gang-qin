@@ -1,1 +1,1 @@
-{"app":{"description":"一台会变色的彩虹钢琴：八个大琴键按下去会换色发声并飞出四种形状的泡泡和花朵，还能跟着下落音符在判定线上弹奏内置的十首乐曲，可自动演奏。","name":"变色钢琴"},"capabilities":{"optional":[],"required":[]},"format":"pocket.app","formatVersion":2,"runtime":{"allowsPageZoom":false,"entry":"index.html","sdkVersion":2}}
+{"app":{"description":"在变色钢琴中再增加几首内置乐曲","name":"变色钢琴"},"capabilities":{"optional":[],"required":[]},"format":"pocket.app","formatVersion":2,"runtime":{"allowsPageZoom":false,"entry":"index.html","sdkVersion":2}}

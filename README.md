@@ -2,7 +2,7 @@
 
 [![Made with SparkBuild](sparkbuild/badge.svg)](https://apps.apple.com/app/id6821768303)
 
-一台会变色的彩虹钢琴：八个大琴键按下去会换色发声并飞出四种形状的泡泡和花朵，还能跟着下落音符在判定线上弹奏内置的十首乐曲，可自动演奏。
+在变色钢琴中再增加几首内置乐曲
 
 **在线体验**: <https://jq-miao.github.io/bian-se-gang-qin/>
 

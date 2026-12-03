@@ -1,6 +1,6 @@
 {
   "author" : "JQ-miao",
-  "description" : "一台会变色的彩虹钢琴：八个大琴键按下去会换色发声并飞出四种形状的泡泡和花朵，还能跟着下落音符在判定线上弹奏内置的十首乐曲，可自动演奏。",
+  "description" : "在变色钢琴中再增加几首内置乐曲",
   "files" : [
     ".nojekyll",
     "README.md",
@@ -36,14 +36,14 @@
   "nativeCapabilities" : [
 
   ],
-  "releaseID" : "56A18E83-C5DD-473A-B8FA-F57CA89DD539",
+  "releaseID" : "590297CD-D951-4F44-9CCE-93DDC553B5B1",
   "runtime" : {
     "formatVersion" : 2,
     "sdkVersion" : 2
   },
   "slug" : "bian-se-gang-qin",
   "source" : "sparkbuild/bian-se-gang-qin.zip",
-  "sourceRevision" : "e6138d2a7a2e27c730dccabcca50ba4434bbefa32c33eb66a88f3da6d99f0780",
+  "sourceRevision" : "879bf8cb0143d1c6812a63b0955dfa538f3b75ed88755d7a09989d84c93841eb",
   "url" : "https://jq-miao.github.io/bian-se-gang-qin/",
-  "version" : "1.3.0"
+  "version" : "1.4.0"
 }
